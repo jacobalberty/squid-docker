@@ -6,8 +6,8 @@ fi
 
 if [[ "$1" == "squid" ]]; then
   shift;
-  /usr/sbin/squid ${@}
+  exec /usr/sbin/squid "$@"
 else
-  exec ${@}
+  exec "$@"
 fi
 
